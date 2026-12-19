@@ -6,25 +6,25 @@ cask "gitstead" do
     end
   end
 
-  version "0.9.1"
+  version "0.9.2"
 
   on_macos do
     on_arm do
-      sha256 "b8aa2a4fa42b5bd7b1fe8a56f27409ee33d18b38bc05bd786ecd45e731a650e4"
+      sha256 "aee3dbe91fb4144e2f4e00467d3b8e0973c460ae7265869e7ecfb3149dfdfe3a"
       url "https://github.com/ashtonian/gitstead/releases/download/v#{version}/gitstead_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c198e9fa5f5b0677b37e0a783e6285ba93dd97c091ef722002601e71c2469a3c"
+      sha256 "cb38ab7d61ad12a044bd92c9b4d1eb13bf21385fb234ff6b4f6b197f83e1a115"
       url "https://github.com/ashtonian/gitstead/releases/download/v#{version}/gitstead_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "61efabc11c4043bb434f656cb5858fe723554c46ce103ac7fb571d03ce58c5c5"
+      sha256 "620d8dfd7b5df8880d8b42bbf34739fd2d3eb89318b175f9717fe330fab09f81"
       url "https://github.com/ashtonian/gitstead/releases/download/v#{version}/gitstead_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3b9962b2ebcf6823a8ee37235ebfcecf8c5f074d43e091f906086d9bd94ee11a"
+      sha256 "ffb5610ac7b3fe1485759edf078499eb55088a542a697e2302a6ee0639987d31"
       url "https://github.com/ashtonian/gitstead/releases/download/v#{version}/gitstead_#{version}_linux_amd64.tar.gz"
     end
   end
