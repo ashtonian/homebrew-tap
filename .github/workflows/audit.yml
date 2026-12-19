@@ -5,7 +5,16 @@ name: Audit
 on:
   push:
     branches: [main]
+    paths: &tap-inputs
+      - Casks/**
+      - Formula/**
+      - Library/**
+      - cmd/**
+      - "*.rb"
+      - "*.json"
+      - .github/workflows/audit.yml
   pull_request:
+    paths: *tap-inputs
   workflow_dispatch:
 
 permissions:
